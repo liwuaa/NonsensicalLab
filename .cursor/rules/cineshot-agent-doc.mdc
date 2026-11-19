@@ -1,14 +1,14 @@
 ---
 description: CineShot 模块改动前后必须维护 Agent 功能文档
-globs: Assets/CineShot/**,Assets/CineDemo/**
+globs: Packages/com.nonsensicallab.nonsensicalkit.simulation/CineShot/**,Assets/NonsensicalSamples/NonsensicalKit.Simulation/CineDemo/**
 alwaysApply: false
 ---
 
 # CineShot Agent 文档
 
-改 `Assets/CineShot/**` 前先读：
+改 `Packages/com.nonsensicallab.nonsensicalkit.simulation/CineShot/**` 前先读：
 
-`Assets/CineShot/Docs/AGENT.md`
+`Packages/com.nonsensicallab.nonsensicalkit.simulation/CineShot/Docs/AGENT.md`
 
 改完后同一轮更新该文档：
 

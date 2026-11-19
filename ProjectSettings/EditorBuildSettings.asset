@@ -6,6 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/NonsensicalSamples/NonsensicalKit.Core/GUISetting/Setting.unity
-    guid: 720c14d6d94a0a846be39ed1efa6b61b
+    path: Assets/NonsensicalSamples/NonsensicalKit.Simulation/CineDemo/Scenes/Demo_RigGallery.unity
+    guid: de96a9c19be7e1341be47e19e70b2040
   m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
