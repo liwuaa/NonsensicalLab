@@ -1,19 +1,17 @@
 ---
-description: CineShot 模块改动前后必须维护 Agent 功能文档
+description: CineShot 模块改动前后必须维护分层 Agent 文档
 globs: Packages/com.nonsensicallab.nonsensicalkit.simulation/CineShot/**,Assets/NonsensicalSamples/NonsensicalKit.Simulation/CineDemo/**
 alwaysApply: false
 ---
 
 # CineShot Agent 文档
 
-改 `Packages/com.nonsensicallab.nonsensicalkit.simulation/CineShot/**` 前先读：
+改匹配文件前读：
 
-`Packages/com.nonsensicallab.nonsensicalkit.simulation/CineShot/Docs/AGENT.md`
+`Packages/com.nonsensicallab.nonsensicalkit.simulation/CineShot/AGENTS.md`
 
-改完后同一轮更新该文档：
+只再读索引里与本次相关的 `Docs/当前/` 篇。不要整份读 `Docs/变更记录.md`。
 
-1. 在「变更记录」顶部追加本日要点
-2. 行为 / 字段 / 机位 / 转场 / 焦点有变则改对应章节
-3. 不要改桌面上的原始方案 md；以 `AGENT.md` 为实现真相。给人看的用法在 `Docs/使用说明.md`，不要把两份写成重复的长文
+改完同一轮按 AGENTS.md「本轮收工」更新：当前真相就地改、变更记录顶部追加、不可撤销决策写入 `Docs/决策/`。
 
-未读或未更新 `AGENT.md` 不算完成 CineShot 任务。
+桌面方案原稿不是实现真相。给人看的用法在 `Docs/使用说明.md`。未读或未更新不算完成。
